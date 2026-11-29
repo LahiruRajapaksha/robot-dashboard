@@ -1,5 +1,7 @@
 # Robot Dashboard
 
+[Planned architecture (Excalidraw)](https://link.excalidraw.com/readonly/Wjhx2p6KM1h5LEQGS6NF)
+
 Robot Dashboard is a personal Angular learning project inspired by dairy farm automation. It simulates a shift-start check where a farm operator can scan robot statuses and spot equipment that may need attention.
 
 The current version displays simulated robots and their online, offline, or maintenance status. I’m building it to transfer my React and Next.js experience to Angular through a hands-on project.
