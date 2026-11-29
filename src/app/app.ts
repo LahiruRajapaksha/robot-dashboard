@@ -15,8 +15,8 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('robot-dashboard is for you Lahiru');
-  robots: Robot[] = [
+  protected readonly title = signal('Robot Dashboard');
+  protected readonly robots: Robot[] = [
     {
       id: 1,
       name: '0001A',
@@ -25,7 +25,7 @@ export class App {
     {
       id: 2,
       name: '0001B',
-      status: 'online',
+      status: 'offline',
     },
     {
       id: 3,
@@ -35,7 +35,7 @@ export class App {
     {
       id: 4,
       name: '0001D',
-      status: 'online',
+      status: 'maintenance',
     },
   ];
 }
