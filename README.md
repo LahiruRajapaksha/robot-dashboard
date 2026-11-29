@@ -31,10 +31,9 @@ flowchart TD
     App --> Template
 ```
 
-## What I’m building next
+## Project progress
 
-1. Add an accessible status filter and last-reported timestamps. Use Angular signals to derive the visible list.
-2. Add a login route and practise reactive forms and server-side sessions.
-3. Connect the dashboard to an API and handle loading, errors, and stale robot data.
-
-The [learning roadmap](README-learning.md) has the milestones and acceptance criteria.
+1. **Scaffolded the app.** Set up Angular with standalone components, routing, SCSS, and Vitest.
+2. **Built the first dashboard screen.** Defined a TypeScript model for mock robots and rendered their names and statuses with Angular’s `@for`.
+3. **Up next.** Add a keyboard-accessible status filter and show when each robot last reported. Then use Angular’s `HttpClient` to fetch outdoor temperature and humidity from Open-Meteo, with loading and error states.
+4. **Later.** Add a login route with reactive forms and a server-side session.

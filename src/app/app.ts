@@ -16,6 +16,7 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('Robot Dashboard');
+
   protected readonly robots: Robot[] = [
     {
       id: 1,
@@ -38,4 +39,13 @@ export class App {
       status: 'maintenance',
     },
   ];
+  protected filteredRobots: Robot[] = this.robots;
+
+  protected onStatusChange(status: string): void {
+    if (status.toLocaleLowerCase() === 'all') {
+      this.filteredRobots = this.robots;
+    } else {
+      this.filteredRobots = this.robots.filter((robot) => robot.status === status);
+    }
+  }
 }
